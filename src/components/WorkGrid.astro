@@ -4,6 +4,7 @@ import type { ImageMetadata } from "astro";
 import HexGrid from "../components/HexGrid.astro";
 import { imageConfig } from "astro:assets";
 import { undefined } from "astro:schema";
+import { formatFuzzyDate } from "../lib/fuzzyDateFormat";
 
 const {
   collection  = [],
@@ -26,6 +27,9 @@ const tiles = await Promise.all(collection.map(async (p) => {
       src = optimized.src;
     }
   }
+  const periodJson = p.data.period
+    ? ('toJSON' in p.data.period ? p.data.period.toJSON() : p.data.period)
+    : null;
   return {
     id: `${p.id}`,
     href: `${base}/works/${p.id}`,
@@ -35,6 +39,7 @@ const tiles = await Promise.all(collection.map(async (p) => {
     desc: p.data.desc,
     keywords: p.data.keywords,
     tags: p.data.tags,
+    period: periodJson ? formatFuzzyDate(periodJson, 'en-GB') : '',
   };
 }));
 

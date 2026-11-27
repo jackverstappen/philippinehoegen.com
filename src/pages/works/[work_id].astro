@@ -120,11 +120,13 @@ const { Content } = await render(work);
     <div class="content-wrap">
       <div>
         {coverImage && (
-          <Image
-            class="image fade-in cover"
-            src={coverImage}
-            alt={work.data.title}
-          />
+          <button type="button" class="cover-btn" data-cover-open aria-label={`Open gallery: ${work.data.title}`}>
+            <Image
+              class="image fade-in cover"
+              src={coverImage}
+              alt={work.data.title}
+            />
+          </button>
         )}
         <span>{mediaCount} media-files associated</span>
         <Gallery
@@ -201,10 +203,18 @@ const { Content } = await render(work);
   object-fit: contain;
   display: block;
 }
+  .cover-btn {
+    display: block;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    width: 100%;
+  }
 
 </style>
 
-<script define:vars={{ prevUrl: `${base}/works/${prevWork.id}`, nextUrl: `${base}/works/${nextWork.id}`, viewAllUrl: `${base}/works` }}>
+<script define:vars={{ prevUrl: `${base}/works/${prevWork.id}`, nextUrl: `${base}/works/${nextWork.id}`, viewAllUrl: `${base}/works`, hasGallery: coverAndSlides.length > 0 }}>
   const isGalleryOpen = () =>
     !document.querySelector('[data-gallery-backdrop]')?.hasAttribute('hidden');
 
@@ -215,9 +225,13 @@ const { Content } = await render(work);
     if (e.key === 'Backspace')   { window.location.href = viewAllUrl; }
     if (e.key === 'ArrowRight') { window.location.href = nextUrl; }
 
-    if (e.key === ' ') {
+    if (e.key === 'Enter' && hasGallery) {
       e.preventDefault();
       document.querySelector('[data-gallery-thumb]')?.click();
     }
   }, { capture: true });
+
+  document.querySelector('[data-cover-open]')?.addEventListener('click', () => {
+    document.querySelector('[data-gallery-thumb]')?.click();
+  });
 </script>

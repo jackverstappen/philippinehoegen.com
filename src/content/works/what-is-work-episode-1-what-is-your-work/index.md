@@ -6,6 +6,7 @@ desc: >-
 keywords: >-
   Artistic Research, collaboration, Julia Reist, Miriam Hempel, kunsthal Gent,
   labour, work
+period: April 2021
 cover: cover.jpg
 media: []
 tags:

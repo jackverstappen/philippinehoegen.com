@@ -5,9 +5,9 @@ import Separator from "../components/Separator.astro";
 const currentPath = Astro.url.pathname;
 const routes = {
   "/": "Home",
-  "/works/": "Works",
-  "/news/": "News",
-  "/bio/": "Bio",
+  "/works": "Works",
+  "/news": "News",
+  "/bio": "Bio",
 };
 const activeRoute = routes[currentPath] || null;
 ---
@@ -22,12 +22,12 @@ const activeRoute = routes[currentPath] || null;
     <div>
       <ul class="flex text-base list-none gap-4 my-0 mx-2 p-0">
         <li>
-          <a href="/works/" class={activeRoute === "Works" ? "current" : ""} data-astro-prefetch>
+          <a href="/works" class={activeRoute === "Works" ? "current" : ""} data-astro-prefetch>
             <TextSlider content="Works" />
           </a>
         </li>
         <li>
-          <a href="/bio/" class={activeRoute === "Bio" ? "current" : ""} data-astro-prefetch>
+          <a href="/bio" class={activeRoute === "Bio" ? "current" : ""} data-astro-prefetch>
             <TextSlider content="Bio" />
           </a>
         </li>

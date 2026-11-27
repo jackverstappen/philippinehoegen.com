@@ -13,9 +13,11 @@ type Props = {
 
 <script>
   function onHexHover(e: Event) {
-    const { slug } = (e as CustomEvent).detail;
+    const { slug, period } = (e as CustomEvent).detail;
     const caption = document.getElementById('header-caption') as HTMLElement | null;
-    if (caption) caption.textContent = slug ?? '';
+    if (!caption) return;
+    if (!slug) { caption.textContent = ''; return; }
+    caption.textContent = period ? `${slug} — ${period}` : slug;
   }
 
   function init() {

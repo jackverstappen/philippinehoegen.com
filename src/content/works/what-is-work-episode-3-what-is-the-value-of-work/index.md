@@ -8,6 +8,7 @@ keywords: >-
   Artistic Research, Julia Reist, Kunsthal Gent, Miriam Humpel, Participatory,
   Performance, labour, performative research, work
 cover: cover.jpg
+period: 6 May 2021
 media:
   - media/0.jpg
   - media/1.jpg

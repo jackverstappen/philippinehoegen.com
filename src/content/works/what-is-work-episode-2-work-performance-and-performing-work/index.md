@@ -2,6 +2,7 @@
 title: 'What is work? Episode 2: Work Performance and Performing Work'
 desc: 'What is work? Episode 2: Work Performance and Performing Work: A day-long working session, with Philippine Hoegen, Julia Reist, Miriam Hempel with Gary Farrelly, Amel Omar, Sid Dankers, Sofia Caesar and other guests that will be live streamed from the Kunsthal'
 keywords: ''
+period: 22 April 2021
 cover: 'cover.jpg'
 media:
 tags:
