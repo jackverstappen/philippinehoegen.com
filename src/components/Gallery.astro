@@ -17,6 +17,7 @@ const {
   images,
   label   = 'Image gallery',
   columns = 3,
+  hideFirstThumb = false,
 } = Astro.props;
 
 const processedImages = await Promise.all(
@@ -33,7 +34,7 @@ const processedImages = await Promise.all(
   <!-- Thumbnail grid -->
   <ul class="gallery-grid" style={`--cols: ${columns};`} aria-label={label}>
     {processedImages.map((img, i) => (
-      <li>
+      <li hidden={hideFirstThumb && i === 0} style={hideFirstThumb && i === 0 ? 'display:none' : undefined}>
         <button
           class="gallery-thumb"
           data-gallery-thumb

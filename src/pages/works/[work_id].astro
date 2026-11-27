@@ -83,6 +83,8 @@ const slides = (!work.data.media || !work.data.media.length) ? [] :
     })
   )).filter(Boolean);
 
+const coverAndSlides = [coverImage ? { src: coverImage, alt: `cover ${work.data.title}`, caption: undefined } : null].concat(slides).filter(Boolean);
+
 // Render the content of the current work (e.g., markdown or MDX)
 const { Content } = await render(work);
 ---
@@ -126,9 +128,10 @@ const { Content } = await render(work);
         )}
         <span>{mediaCount} media-files associated</span>
         <Gallery
-      images={slides}
+      images={coverAndSlides}
       label={work.data.title}
       columns={3}
+      hideFirstThumb={!!coverImage}
     />
       </div>
       <div class="content">
