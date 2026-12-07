@@ -3,7 +3,7 @@ title: 'Ventriloquists III, Narrative Matters version'
 desc: 'Performance Ventriloquists III at the conference: Narrative Matters, July 2-5, 2018, Enschede, the Netherlands.'
 keywords: 'Artistic Research, Performance, Philippine Hoegen, U-Twente, Versioning, conference, performative lecture'
 cover: 'cover.jpg'
-period: 2-5 July 2018
+period: 2 July 2018
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'
