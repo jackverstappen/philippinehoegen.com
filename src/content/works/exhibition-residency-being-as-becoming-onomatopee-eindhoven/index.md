@@ -3,7 +3,7 @@ title: 'Exhibition / Residency "Being as Becoming" Onomatopee, Eindhoven'
 desc: 'Being as Becoming at Onomatopee Eindhoven, August 25 – October 30, Featuring artists Philippine Hoegen and Alex Farrar'
 keywords: 'Alex Farrar, Art Education, Artistic Research, Eindhoven, Kristien Van Den Brande, Leo Kay, Lilia Mestre, Nicolas Y Galeazzi, Onomatopee Eindhoven, collaboration, onomatopee'
 cover: 'cover.jpg'
-period: 25 August 2018 - 30 October 2018
+period: 25 August 2018
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'
