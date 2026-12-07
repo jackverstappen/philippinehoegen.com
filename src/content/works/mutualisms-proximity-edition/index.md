@@ -3,6 +3,7 @@ title: 'Mutualisms Proximity Edition'
 desc: 'Mutualisms edition of Proximity Magazine, Chicago'
 keywords: 'Chicago, Mutualisms, Philippine Hoegen, Proximity Magazine, art magazine, artists collaborations, carolien stikker'
 cover: 'cover.jpg'
+period: 9 November 2011
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

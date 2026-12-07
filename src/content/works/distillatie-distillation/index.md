@@ -3,6 +3,7 @@ title: 'Distillatie/Distillation'
 desc: 'Public discussion and launch of Kunstwordtterugkunst, Cahier for Contemporary Art, #4. Location: de Ketelfactory, Schiedam'
 keywords: 'Art Magazine, Artists book, Book Launch, Florette Dijkstra, Kunstwordtterugkunst, Loek Grootjans, Schiedam, de Ketelfactory'
 cover: 'cover.jpg'
+period: 13 January 2013
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

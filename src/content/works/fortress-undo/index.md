@@ -3,6 +3,7 @@ title: 'Fortress: Undo'
 desc: "A choreografed participative event, made in collaboration with students of AKV St Joost, on the occasion of the 'Studium Generale', and as part of my practice based research 'The Self as a Relational Infrastruture in Process'."
 keywords: 'AKV St Joost, Artistic Research, Objecthood, Performative research, Personhood, choreografed performative event, performance'
 cover: 'cover.jpg'
+period: 12 October 2017
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

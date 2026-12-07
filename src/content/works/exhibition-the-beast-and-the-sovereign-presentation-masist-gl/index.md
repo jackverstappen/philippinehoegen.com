@@ -12,6 +12,7 @@ Curators: Hans D. Christ, Iris Dressler, Paul B. Preciado and Valentín Roma.
 Exhibition organized and co-produced by the Museu d''Art Contemporani de Barcelona (MACBA) and the Württembergischer Kunstverein (WKV) Stuttgart.'
 keywords: 'Artists book Banu Cennetoglu, Barcelona, MACBA, Masist Gul, Massist'
 cover: 'cover.jpg'
+period: March 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

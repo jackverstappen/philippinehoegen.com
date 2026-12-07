@@ -6,6 +6,7 @@ At BOZAR, as part of Performatik19
 March 16th, 2019'
 keywords: 'Anna Bitkina, BOZAR, Brussels, Chto Delat, Gary Farrelly, Gluklya, Performance, Performatik19, Philippine Hoegen, Teresa Cos'
 cover: 'cover.jpg'
+period: 16 March 2019
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

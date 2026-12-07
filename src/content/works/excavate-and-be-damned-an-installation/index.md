@@ -3,6 +3,7 @@ title: 'Excavate and be Damned? An installation'
 desc: 'Installation by Banu Cennetoglu and Philippine Hoegen, 2012, video on monitor, sound track and printed item.'
 keywords: ''
 cover: 'cover.jpg'
+period: May 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

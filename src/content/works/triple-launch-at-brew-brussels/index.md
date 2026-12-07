@@ -2,6 +2,7 @@
 title: 'Triple Launch at BREW Brussels'
 desc: 'Our first event at BREW: a triple launch, on Saturday June 1st, 6 to 8pm. Three new releases will each be introduced in a short presentation, the talks and discussion will be in English.'
 keywords: 'Artistic Research, Artists book, Brew Brussels, Sebastien Reuze, Voebe de Gruyter, brussels, calcite revolt, carolien stikker, roma publications'
+period: 1 June 2012
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

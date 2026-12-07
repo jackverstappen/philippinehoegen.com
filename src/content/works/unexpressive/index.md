@@ -2,6 +2,7 @@
 title: 'Unexpressive'
 desc: 'Exhibition at De Ketelfactory, Schiedam. Artists: Loek Grootjans, Philippine Hoegen, Mirjam Kuitenbrouwer, Wesley Meuris, Emma van der Put, Lon Robbé, Simon van Til, Curator: Florette Dijkstra, also editor and initiator of KUNST WORDT TERUGKUNST'
 keywords: 'Exhibition, de Ketelfactory'
+period: 25 November 2012
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

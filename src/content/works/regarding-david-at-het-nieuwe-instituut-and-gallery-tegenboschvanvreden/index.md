@@ -3,6 +3,7 @@ title: 'Regarding David at Het Nieuwe Instituut and Gallery Tegenboschvanvreden'
 desc: 'The performance ''Regarding David'' by Philippine Hoegen at Het Nieuwe Instituut, Rotterdam and Gallery Tegenboschvanvreden, Amsterdam'
 keywords: 'Amsterdam, Artistic Research, Gallery Tegenboschvanvreden, Philippine Hoegen, Pietje Tegenbosch, Tegenboschvanvreden, performance, performative lecture'
 cover: 'cover.jpg'
+period: 20 May 2016
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

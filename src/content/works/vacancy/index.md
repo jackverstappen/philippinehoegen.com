@@ -2,6 +2,7 @@
 title: 'Vacancy'
 desc: 'Vacancy is a slide installation consisting of 28 slides that are projected in succession.'
 keywords: 'De Appel Amsterdam, Philippine Hoegen, slide installation'
+period: 2001
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

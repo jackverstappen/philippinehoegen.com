@@ -3,6 +3,7 @@ title: 'Stage'
 desc: 'Video installation which consists of 2 projections installed back-to-back and 2 audio tracks.'
 keywords: 'Installation, Philippine Hoegen, border, museum van Bommel van Dam'
 cover: 'cover.jpg'
+period: 2 September 2012 - 6 Januari 2013  
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

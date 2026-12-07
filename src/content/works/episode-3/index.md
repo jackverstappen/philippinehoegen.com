@@ -1,6 +1,7 @@
 ---
 title: 'What is Work? Episode 3: What is the Value of Work?'
 cover: 'cover.jpg'
+period: 6 May 2021
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

@@ -3,6 +3,7 @@ title: 'Excavate and be Damned?'
 desc: '.A round table discussion by Banu Cennetoglu & Philippine Hoegen, with Neil Cooper and Kevin Williamson, for the Collective Gallery in Edinburgh.'
 keywords: 'Artists book, Banu Cennetoglu, Bent Books, Collective Gallery Edinburgh, Philippine Hoegen, masist gül'
 cover: 'cover.jpg'
+period: 12 May 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

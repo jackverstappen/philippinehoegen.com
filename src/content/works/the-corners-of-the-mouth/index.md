@@ -3,6 +3,7 @@ title: 'The Corners of the Mouth'
 desc: 'The Corners of the Mouth, 03/03/2021, 19-21h, Online participatory event with Samah Hijawi, Philippine Hoegen, Eleni Kamma, Gosie Vervloessem, i.c.w. Jubilee'
 keywords: 'Eleni Kamma, Gosie Vervloessem, Jubilee, Online performative event, Philippine Hoegen, Samah Hijawi, Artisitic research, performance'
 cover: 'cover.jpg'
+period: 3 March 2021
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

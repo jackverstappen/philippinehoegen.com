@@ -3,6 +3,7 @@ title: 'Presentation DIS Seminar _Kunst en Onderzoek, 2019'
 desc: 'A performative presentation during DIS_SEMINAR, Kunst en Onderzoek titled Ventriloquists III: a ±25-minute performance which is both a research method in, and a presentation of, the practice-based research Hoegen is conducting at CARADT entitled ''The Self as a Relational Infrastructure in Process''.'
 keywords: 'Art = Research, Artistic Research, CARADT, HKU, Performance, Philippine Hoegen, Versioning, artistic research, gender, performance lecture, personhood, tolhuistuinen'
 cover: 'cover.jpg'
+period: 13 September 2019
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

@@ -3,6 +3,7 @@ title: 'Ventriloquists 1'
 desc: "Interview in the shape of a performance, part of a collaboration with Martin en Inge Riebeek for their project 'The Essential'."
 keywords: 'David, Martin en Inge Riebeek, brussels, collaboration, performance, performance video'
 cover: 'cover.jpg'
+period: 2017
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

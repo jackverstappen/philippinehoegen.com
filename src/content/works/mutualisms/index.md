@@ -3,6 +3,7 @@ title: 'Mutualisms'
 desc: 'Exhibition at Co-prosperity Sphere, Chicago, 2011'
 keywords: 'Chicago, Philippine Hoegen, art and reciprocity, artists collaborations'
 cover: 'cover.jpg'
+period: 9 September 2011
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

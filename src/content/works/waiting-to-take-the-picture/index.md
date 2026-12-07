@@ -3,6 +3,7 @@ title: 'waiting to take the picture'
 desc: '2009, Video Installation with six monitors.'
 keywords: 'Philippine Hoegen, artists collaborations, carolien stikker, installation, photography, video'
 cover: 'cover.jpg'
+period: 19 September 2009
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

@@ -3,6 +3,7 @@ title: 'Smoke no smoke'
 desc: ''
 keywords: ''
 cover: 'cover.jpg'
+period: 2009
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

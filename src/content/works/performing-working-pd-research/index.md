@@ -3,6 +3,7 @@ title: 'Performing Working PD research'
 desc: 'Professional Doctorate Performing Working'
 keywords: 'HKU, Performing Working, Professional doctorate,performance researc'
 cover: 'cover.jpg'
+period: May 2023
 media:
 tags:
 

@@ -3,6 +3,7 @@ title: 'Unfinished Business'
 desc: 'UNFINISHED BUSINESS - THE POLITICS OF ARTPRODUCTION AND LABOUR IN THE DOMESTIC SPACE, at Sattelkamer Bern, curated by Julia Reist and Myriam Gallo, with Martina Baldinger, Philippine Hoegen, Alain Jenner, Bruno Listopad und Nikola Knežević, Angela Marzullo, Maya Minder und Corinna Matter, Alizé Rose-May Monod, Sophia Rodriguez und Oneka von Schrader, Gosie Vervloessem'
 keywords: 'Artistic Research, Performance, Philippine Hoegen, Sophia Rodriguez und Oneka von Schrader, Versioning, bern, david, julia reist, myriam Gallo, sattelkamer, ventriloquists'
 cover: 'cover.jpg'
+period: 2019
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

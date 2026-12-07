@@ -3,6 +3,7 @@ title: 'Exterior Monologue'
 desc: 'Performative Lecture, performed at the universtity of art and design in Cluj-Napoca'
 keywords: 'performance, performative lecture'
 cover: 'cover.jpg'
+period: 6 October 2013
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

@@ -3,6 +3,7 @@ title: 'Masist Gül-Berlin Biennale 2008-Schinkel Pavillon'
 desc: 'Exhibition of work by Masist Gül at the Schinkel Biennale as part of the Berlin Biennal 2008'
 keywords: 'Artists book, Banu Cennetoğlu, Bent books, Border, Philippine Hoegen, artists collaborations, berlin biennale, masist gül'
 cover: 'cover.jpg'
+period: 23 May 2008
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

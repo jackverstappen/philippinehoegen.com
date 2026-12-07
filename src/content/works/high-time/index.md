@@ -3,6 +3,7 @@ title: 'High Time'
 desc: 'Artistic Symposium at the Stadtgalerie Bern'
 keywords: 'Stadtgalerie Bern, artistic research, symposium'
 cover: 'cover.jpg'
+period: 13 December 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

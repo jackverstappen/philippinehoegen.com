@@ -3,6 +3,7 @@ title: 'Workshop UAD Cluj, RO'
 desc: 'Workshop by Philippine Hoegen at Cluj University for Art and Design'
 keywords: 'AKV St Joost, University for Art and Design'
 cover: 'cover.jpg'
+period: 7-10 October 2013
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

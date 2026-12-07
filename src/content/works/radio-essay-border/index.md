@@ -3,6 +3,7 @@ title: 'Radio essay Border'
 desc: 'Radio essay over de politieke, fysieke en mentale dimensies van het bregrip grens/ radio essay on political, physical and mental aspects of the concept of borders.'
 keywords: 'Amigo Boras, Border, Dimitri Tokmetzis Florian Schneider, Grens, Henk van Houtum, Museum van Bommel van Dam, Philippine Hoegen, Venlo, radio L1'
 cover: 'cover.jpg'
+period: 30 June 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

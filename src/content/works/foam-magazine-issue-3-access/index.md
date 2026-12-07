@@ -3,6 +3,7 @@ title: 'Foam Magazine Issue #3 Access'
 desc: 'Foam Magazine, Access, January 2003, artist''s contribution by Philippine Hoegen'
 keywords: 'Foam Amsterdam, Foam Magazine'
 cover: 'cover.jpg'
+period: January 2003
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

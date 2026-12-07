@@ -3,6 +3,7 @@ title: 'Rongwrong'
 desc: 'Discussion at rongwrong'
 keywords: 'Artists book, Banu Cennetoglu, Bent Books, Philippine Hoegen, masist gül, rongwrong'
 cover: 'cover.jpg'
+period: 22 April 2012
 media:
 tags:
   - 'display'
@@ -12,6 +13,7 @@ tags:
 > 
 > *'The School of Life', Banu Cennetoglu and Philippine Hoegen at Rongwrong*
 > 
+> [https://rongwrong.org/S-o-L-Banu-Cennetoglu-and-Philippine-Hoegen](https://rongwrong.org/S-o-L-Banu-Cennetoglu-and-Philippine-Hoegen)
 > 
 > Dear .......................,
 > 

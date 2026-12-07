@@ -3,6 +3,7 @@ title: 'Images to Words'
 desc: 'Video Installation'
 keywords: 'Philippine Hoegen, art and literature, text and image'
 cover: 'cover.jpg'
+period: 2011
 media:
 tags:
   - 'works'

@@ -3,6 +3,7 @@ title: 'Tool for a Conversation 1, 2014'
 desc: 'A game that is a tool for a conversation'
 keywords: ''
 cover: 'cover.jpg'
+period: 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

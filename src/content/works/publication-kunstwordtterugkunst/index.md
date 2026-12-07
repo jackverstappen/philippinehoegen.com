@@ -3,6 +3,7 @@ title: 'Publication: KunstWordtTerugKunst'
 desc: 'Cahier for contemporary art'
 keywords: 'Art Magazine, Artists book, Donald Judd, Florette Dijkstra, henk Visch, Philippine Hoegen, Samuel Beckett, Thomas Hischhorn, de Ketelfactory'
 cover: 'cover.jpg'
+period: 13 January 2013
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

@@ -3,6 +3,7 @@ title: 'Ventriloquists II'
 desc: 'Ventriloquists 2, a 25-minute solo performance.'
 keywords: 'BREW, Brew Brussels, artistic research, narrative, performance, performing narratives, vertriloquism, voicing'
 cover: 'cover.jpg'
+period: 3 November 2017
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

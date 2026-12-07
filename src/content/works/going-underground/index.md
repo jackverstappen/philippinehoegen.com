@@ -3,6 +3,7 @@ title: 'Going Underground'
 desc: 'Review of Project Biennale D-0-ARK, Sarajevo, by Philippine Hoegen & Saskia van Stein'
 keywords: 'Banu Cennetoglu, Basak Senova, D0-ARK, Sarajevo, Tito, art review'
 cover: 'cover.jpg'
+period: May 2013
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

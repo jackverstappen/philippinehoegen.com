@@ -6,6 +6,7 @@ An array of people with different perspectives on the Brussels or Belgian art wo
 Commissioned by Art Brussels.'
 keywords: 'Adrien Tirtiaux, Albert Baronian, Amaryllis Jacobs, Art Brussels, Betty Lechien, Dirk Snauwaert, Eva Wittocx, Interview, Maarten Vanden Eynde, Nav Haq, Pelagie Gbaguidi, Sonia Dermience Sophie Lauwers, Sophie Nys'
 cover: 'cover.jpg'
+period: 19 April 2018
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

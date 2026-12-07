@@ -6,6 +6,7 @@ cover: 'cover.jpg'
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'
+period: 2015
 tags:
   - 'image_and_word'
   - 'research'

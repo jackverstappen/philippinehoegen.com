@@ -3,6 +3,7 @@ title: 'Hey You!'
 desc: 'Philippine Hoegen, Liliia Mestre, Kristien Van Den Brande, Derk Byvanck in research residency at Buda, Kortrijk, from June 22 to July 2020'
 keywords: '#budacultuurcentrum, Buda, Buda Kortrijk, Derk Byvanck, artistic research, artists residency, buda residency, Kristien Van Den Brande, Lilia Mestre'
 cover: 'cover.jpg'
+period: 22 June 2020
 media:
 tags:
   - 'house'

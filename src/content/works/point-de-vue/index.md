@@ -3,6 +3,7 @@ title: 'Point de Vue'
 desc: 'Tentoonstelling 200 jaar Avans AKV St Joost'
 keywords: 'AKV St Joost, Exhibition, Installation, Jubileum Avans 200 jaar, Philippine Hoegen, Carolien Stikker, text and image'
 cover: 'cover.jpg'
+period: 3 October 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

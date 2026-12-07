@@ -2,6 +2,7 @@
 title: 'What is Work? Residency Kunsthal Gent'
 desc: 'What is Work? A research residency at Kunsthal Gent, by Philippine Hoegen, Julia Reist and Miriam Hempel.'
 keywords: 'Artistic Research, Kunsthal Gent, Labour, participatory, Work, residency'
+period: 2 May 2021
 media:
 tags:
   - 'house'

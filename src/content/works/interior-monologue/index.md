@@ -3,6 +3,7 @@ title: 'Interior Monologue'
 desc: 'Installation with photo, video on monitor and light box.'
 keywords: 'Installation'
 cover: 'cover.jpg'
+period: 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

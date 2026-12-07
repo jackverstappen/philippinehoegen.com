@@ -3,6 +3,7 @@ title: 'Dividing David 1'
 desc: 'Performance, at PAF, in collaboration with Kristien Van Den Brande'
 keywords: 'APASS, Artistic Research, David, PAF, Performance, Versioning, Versions'
 cover: 'cover.jpg'
+period: March 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

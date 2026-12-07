@@ -3,6 +3,7 @@ title: 'Dividing David 2'
 desc: 'Performance with Kristien Van Den Brande at Aleppo (Laboratory for experiments in performance and politics), Brussels, 2015'
 keywords: 'Aleppo Brussels, David, Participatory, Performance'
 cover: 'cover.jpg'
+period: May 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

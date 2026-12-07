@@ -2,6 +2,7 @@
 title: 'Showing and Hiding'
 desc: 'Showing and Hiding, a round table talk on the display of artworks in contemporary exhibitions.'
 keywords: 'Calcite Revolt, Contemporary Exhibition Practice, Philippine Hoegen'
+period: 28 May 2011
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

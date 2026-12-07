@@ -3,6 +3,7 @@ title: 'Tool for a Conversation 2, 2014'
 desc: 'A Game that is a Tool for a conversation, with Mala Kline and Cecilia Molano'
 keywords: ''
 cover: 'cover.jpg'
+period: 2014
 media:
   - 'media/0.jpg'
 tags:

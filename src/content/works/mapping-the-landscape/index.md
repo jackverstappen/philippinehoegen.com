@@ -3,6 +3,7 @@ title: 'Mapping The Landscape'
 desc: 'Exhibition at Museum van Bommel van Dam'
 keywords: 'Antoine Berghs, Exhibition, Frank Koolen, Heidi Linck, Museum van Bommel van Dam, Paul Devens, Paulien Oltheten, Venlo'
 cover: 'cover.jpg'
+period: 2 September 2012 - 6 Januari 2013  
 media:
 tags:
   - 'exhibition'

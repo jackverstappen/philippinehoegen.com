@@ -2,6 +2,7 @@
 title: 'Tbilisi Artists Book Event'
 desc: 'Tbilisi Artist''s  BookEvent, by Philippine Hoegen an Banu Cennetoglu in collaboration with Geoair, Tbilisi'
 keywords: 'Artists book, Banu Cennetoglu, Geoair, Philippine Hoegen, Tbilisi'
+period: 20 April 2011
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

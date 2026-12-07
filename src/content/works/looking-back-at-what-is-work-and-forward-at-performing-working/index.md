@@ -4,6 +4,7 @@ desc: 'Looking back and looking forward: From what is work? to Performing Workin
 keywords: ''
 cover: 'cover.jpg'
 media:
+period: February 2022
 tags:
   - 'house'
   - 'agent_and_informer'

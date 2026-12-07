@@ -3,6 +3,7 @@ title: 'Performance workshop AKV St Joost'
 desc: 'Perfromance workshop at AKV St Joost, Den Bosch and Breda'
 keywords: 'AKV St Joost, AKV-St Joost, Art Education, Performance'
 cover: 'cover.jpg'
+period: April 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

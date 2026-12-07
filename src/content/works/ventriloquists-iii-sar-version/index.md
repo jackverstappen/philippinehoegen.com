@@ -2,6 +2,7 @@
 title: 'Ventriloquists III, SAR version'
 desc: 'A performance as a presentation of a research, April 11th, during the 9th SAR International Conference on Artistic Research, University of Plymouth April 11-13, 2018. '
 keywords: 'Artistic Research, Avans University, CARADT, Plymouth University, Society for Artistic Research, performance, performative research'
+period: 11-13 April 2018
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

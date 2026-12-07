@@ -5,6 +5,7 @@ keywords: 'Artistic Research, Philippine Hoegen'
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'
+period: 29 May 2015
 tags:
   - 'house'
   - 'capture'

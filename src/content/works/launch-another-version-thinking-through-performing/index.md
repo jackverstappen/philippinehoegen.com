@@ -29,6 +29,7 @@ media:
   - 'media/2.jpg'
   - 'media/3.jpg'
   - 'media/4.jpg'
+period: 30 January 2020
 tags:
   - 'capture'
   - 'works'

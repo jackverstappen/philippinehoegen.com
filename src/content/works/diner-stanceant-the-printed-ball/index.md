@@ -3,6 +3,7 @@ title: 'Diner Stanceant & The Printed Ball'
 desc: ''
 keywords: 'Diner Dansant, Gosie Vervloessem, apass, performative, stance'
 cover: 'cover.jpg'
+period: 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

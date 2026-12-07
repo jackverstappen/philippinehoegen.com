@@ -2,6 +2,7 @@
 title: 'Inscription'
 desc: 'Inscription, commissioned exhibition by Philippine Hoegen and Carolien Stikker, at the Samuel Dorsky Museum, New Paltz, New York in September-November 2009.'
 keywords: 'exhibition, New Paltz, Philippine Hoegen, carolien stikker, samuel Dorsky Museum'
+period: 19 September 2009
 cover: 'cover.jpg'
 media:
   - 'media/0.jpg'

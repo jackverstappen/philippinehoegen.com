@@ -3,6 +3,7 @@ title: 'Presentations Bent Books'
 desc: 'Overview of book fairs and presentations we made or participated in with the Bent Books'
 keywords: 'Artists book, Banu Cennetoglu, Bent books, New York Book Fair, Paperview, Philippine Hoegen, Publish and be Damned, Salon Light, artists collaborations'
 cover: 'cover.jpg'
+period: 2006-2011
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

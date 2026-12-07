@@ -5,6 +5,7 @@ Kunstverein Stuttgart, Stuttgart. The exhibition "The Beast _Is_ the Sovereign" 
 impacting the program and content of public art institutions in Europe
 today.'keywords: 'Banu Cennetoglu, Derrida, Has Christ, Ines Doujak, Iris Dressler, MAC~BA, Masist Gul, Paul B. Preciado, The Beast and the Sovereign, Valentin Roma, WKV Stuttgart, censorship'
 cover: 'cover.jpg'
+period: 17 October 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

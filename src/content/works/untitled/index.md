@@ -3,6 +3,7 @@ title: 'Untitled'
 desc: 'Video (mute), Duration 2 min 15 sec'
 keywords: 'Border, Russia and Estonia, video'
 cover: 'cover.jpg'
+period: 2009
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

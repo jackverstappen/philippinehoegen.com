@@ -3,6 +3,7 @@ title: 'Masist Gül by Banu Cennetoglu and Philippine Hoegen'
 desc: 'The archive of Masist Gül and work about Masist Gül by Banu Cennetoglu and Philippine Hoegen at Kunstraum Lakeside, Klagenfurt. Curators Hedwig Saxenhuber and Christian Kravagna'
 keywords: ''
 cover: 'cover.jpg'
+period: 24 January 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

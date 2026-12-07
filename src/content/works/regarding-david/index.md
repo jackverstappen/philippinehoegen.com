@@ -3,6 +3,7 @@ title: 'Regarding David'
 desc: 'Performance during Volver, a performative conference at Aleppo (laboratory for experiments in performance and politics) Brussels, BE'
 keywords: 'Aleppo Brussels, David, Performance, apass, gender, personhood'
 cover: 'cover.jpg'
+period: 29 May 2015
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

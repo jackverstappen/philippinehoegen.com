@@ -3,6 +3,7 @@ title: 'Practice Based Research Lectorate AKV St Joost'
 desc: 'An enquiry into personhood through a perforative research practice.'
 keywords: 'AKV St Joost, AKV-St Joost, Artistic Research, Philippine Hoegen, Sebastian Olma, performance, performative lecture'
 cover: 'cover.jpg'
+period: 20 January 2017
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

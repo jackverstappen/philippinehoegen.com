@@ -3,6 +3,7 @@ title: 'His Hand is on the Table'
 desc: 'A work or research in progress, an image-based lecture.'
 keywords: 'Artistic Research, Performance, Philippine Hoegen, post colonial'
 cover: 'cover.jpg'
+period: 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

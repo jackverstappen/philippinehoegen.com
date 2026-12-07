@@ -1,6 +1,7 @@
 ---
 title: 'Superstructure'
 desc: 'Superstructure, an artists''  book by Philippine Hoegen and Carolien Stikker.'
+period: 2009
 keywords: 'Artists book, Border, Philippine Hoegen, Thom Zummer, artists collaborations, carolien stikker, felix weigand, samuel dorsky museum, suny press, text and image'
 cover: 'cover.jpg'
 media:

@@ -3,6 +3,7 @@ title: 'Scores for Isolation'
 desc: 'Scores for Isolation is a series of 6 instagram live broadcasts on #onomatopeenet, using the publication Another Version: Thinking Through Performing  by Philippine Hoegen. Broadcasts by Philippine Hoegen, Julia Reist and Miriam Hempel / darethoknow'
 keywords: '#onomatopeenet, #philippinehoegen, instagram live'
 cover: 'cover.jpg'
+period: 22 April 2020
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'
