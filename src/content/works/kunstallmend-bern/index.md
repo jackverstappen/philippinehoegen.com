@@ -3,7 +3,7 @@ title: 'Kunstallmend Bern'
 desc: 'Transnational Art''s Commons at the Damfzentrale during the Bern Biennial'
 keywords: 'Philippine Hoegen, Transnational Art Project, bern biennale'
 cover: 'cover.jpg'
-period: 13-14 September 2014
+period: 13 September 2014
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'
