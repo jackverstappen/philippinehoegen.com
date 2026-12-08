@@ -3,6 +3,7 @@ title: 'Between Art and Politics: There are No Neutral Parties'
 desc: 'As the concluding event, ''There are No Neutral Parties'' was organised by the students of the Minor Course ''Between Art and Politics'', tutored by Philippine Hoegen and Pietje Tegenbosch'
 keywords: 'AKV St Joost, Art Eduction, Art and Politics, Philippine Hoegen, Pietje Tegenbosch'
 cover: 'cover.jpg'
+period: 2012
 media:
   - 'media/0.jpg'
   - 'media/1.jpg'

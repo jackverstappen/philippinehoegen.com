@@ -4,6 +4,7 @@ desc: 'Book fair for independant publishers at Re Rotterdam.'
 keywords: 'Artists book, Calcite Revolt, Maarten Janssen, Voebe de Gruyter, art book fair'
 cover: 'cover.jpg'
 media:
+period: February 2013
 tags:
   - 'exhibition'
 ---

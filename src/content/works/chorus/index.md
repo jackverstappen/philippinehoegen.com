@@ -3,6 +3,7 @@ title: 'Chorus'
 desc: 'Chorus, 2007-8, video installation by Philippine Hoegen'
 keywords: 'Border, Installation, Philippine Hoegen, video'
 cover: 'cover.jpg'
+period: 6 September 2008
 media:
 tags:
   - 'works'
